@@ -1,0 +1,477 @@
+{
+  "version": "S16.0",
+  "last_update": "2025-01-15",
+  "units": {
+    "TFT16_KogMaw": {
+      "name": "克格莫",
+      "cost": 1,
+      "traits": ["迅捷射手", "源计划"],
+      "top_items": ["鬼索的狂暴之刃", "巨人杀手", "斯塔缇克电刃"]
+    },
+    "TFT16_Zoe": {
+      "name": "佐伊",
+      "cost": 5,
+      "traits": ["法师", "幻灵战队"],
+      "top_items": ["蓝霸符", "珠光护手", "灭世者的死亡之帽"]
+    },
+    "TFT16_Garen": {
+      "name": "盖伦",
+      "cost": 3,
+      "traits": ["护卫", "源计划"],
+      "top_items": ["狂徒铠甲", "石像鬼石板甲", "日炎斗篷"]
+    },
+    "TFT16_Akali": {
+      "name": "阿卡丽",
+      "cost": 2,
+      "traits": ["杀手", "迅捷战士"],
+      "top_items": ["无尽之刃", "巨人杀手", "饮血剑"]
+    },
+    "TFT16_Jax": {
+      "name": "贾克斯",
+      "cost": 1,
+      "traits": ["堡垒卫士", "源计划"],
+      "top_items": ["泰坦的坚决", "饮血剑", "鬼索的狂暴之刃"]
+    },
+    "TFT16_Veigar": {
+      "name": "维迦",
+      "cost": 1,
+      "traits": ["法师", "天才"],
+      "top_items": ["蓝霸符", "珠光护手", "海克斯科技枪刃"]
+    },
+    "TFT16_Annie": {
+      "name": "安妮",
+      "cost": 4,
+      "traits": ["法师", "幻灵战队"],
+      "top_items": ["蓝霸符", "珠光护手", "巨人杀手"]
+    },
+    "TFT16_Aphelios": {
+      "name": "厄斐琉斯",
+      "cost": 4,
+      "traits": ["神射手", "迅捷射手"],
+      "top_items": ["鬼索的狂暴之刃", "无尽之刃", "巨人杀手"]
+    },
+    "TFT16_Ashe": {
+      "name": "艾希",
+      "cost": 4,
+      "traits": ["神射手", "源计划"],
+      "top_items": ["最后的轻语", "无尽之刃", "巨人杀手"]
+    },
+    "TFT16_Aurora": {
+      "name": "奥罗拉",
+      "cost": 5,
+      "traits": ["法师", "幻灵战队"],
+      "top_items": ["蓝霸符", "珠光护手", "灭世者的死亡之帽"]
+    },
+    "TFT16_Brand": {
+      "name": "布兰德",
+      "cost": 4,
+      "traits": ["法师", "源计划"],
+      "top_items": ["蓝霸符", "珠光护手", "巨人杀手"]
+    },
+    "TFT16_Caitlyn": {
+      "name": "凯特琳",
+      "cost": 4,
+      "traits": ["神射手", "战略家"],
+      "top_items": ["无尽之刃", "最后的轻语", "巨人杀手"]
+    },
+    "TFT16_ChoGath": {
+      "name": "科加斯",
+      "cost": 4,
+      "traits": ["斗士", "霸主"],
+      "top_items": ["狂徒铠甲", "石像鬼石板甲", "日炎斗篷"]
+    },
+    "TFT16_Ekko": {
+      "name": "艾克",
+      "cost": 2,
+      "traits": ["刺客", "源计划"],
+      "top_items": ["正义之手", "无尽之刃", "巨人杀手"]
+    },
+    "TFT16_Ezreal": {
+      "name": "伊泽瑞尔",
+      "cost": 3,
+      "traits": ["神射手", "迅捷射手"],
+      "top_items": ["最后的轻语", "无尽之刃", "巨人杀手"]
+    },
+    "TFT16_Fiddlesticks": {
+      "name": "费德提克",
+      "cost": 4,
+      "traits": ["法师", "霸主"],
+      "top_items": ["珠光护手", "灭世者的死亡之帽", "离子火花"]
+    },
+    "TFT16_Galio": {
+      "name": "加里奥",
+      "cost": 2,
+      "traits": ["护卫", "堡垒卫士"],
+      "top_items": ["狂徒铠甲", "石像鬼石板甲", "日炎斗篷"]
+    },
+    "TFT16_Gnar": {
+      "name": "纳尔",
+      "cost": 4,
+      "traits": ["斗士", "幻灵战队"],
+      "top_items": ["泰坦的坚决", "饮血剑", "斯特拉克的挑战护手"]
+    },
+    "TFT16_Graves": {
+      "name": "格雷福斯",
+      "cost": 2,
+      "traits": ["强袭射手", "迅捷战士"],
+      "top_items": ["饮血剑", "无尽之刃", "最后的轻语"]
+    },
+    "TFT16_Jayce": {
+      "name": "杰斯",
+      "cost": 4,
+      "traits": ["战略家", "源计划"],
+      "top_items": ["朔极之矛", "巨人杀手", "无尽之刃"]
+    },
+    "TFT16_Jhin": {
+      "name": "烬",
+      "cost": 3,
+      "traits": ["神射手", "战略家"],
+      "top_items": ["无尽之刃", "最后的轻语", "巨人杀手"]
+    },
+    "TFT16_Karma": {
+      "name": "卡尔玛",
+      "cost": 3,
+      "traits": ["法师", "唤灵者"],
+      "top_items": ["蓝霸符", "珠光护手", "巨人杀手"]
+    },
+    "TFT16_LeBlanc": {
+      "name": "乐芙兰",
+      "cost": 4,
+      "traits": ["法师", "战略家"],
+      "top_items": ["蓝霸符", "珠光护手", "灭世者的死亡之帽"]
+    },
+    "TFT16_Leona": {
+      "name": "蕾欧娜",
+      "cost": 2,
+      "traits": ["护卫", "源计划"],
+      "top_items": ["狂徒铠甲", "石像鬼石板甲", "日炎斗篷"]
+    },
+    "TFT16_MissFortune": {
+      "name": "厄运小姐",
+      "cost": 1,
+      "traits": ["强袭射手", "幻灵战队"],
+      "top_items": ["朔极之矛", "珠光护手", "巨人杀手"]
+    },
+    "TFT16_Nami": {
+      "name": "娜美",
+      "cost": 5,
+      "traits": ["法师", "唤灵者"],
+      "top_items": ["蓝霸符", "珠光护手", "海克斯科技枪刃"]
+    },
+    "TFT16_Neeko": {
+      "name": "妮蔻",
+      "cost": 3,
+      "traits": ["法师", "幻灵战队"],
+      "top_items": ["离子火花", "日炎斗篷", "石像鬼石板甲"]
+    },
+    "TFT16_Riven": {
+      "name": "锐雯",
+      "cost": 5,
+      "traits": ["迅捷战士", "源计划"],
+      "top_items": ["饮血剑", "泰坦的坚决", "水银"]
+    },
+    "TFT16_Samira": {
+      "name": "莎弥拉",
+      "cost": 5,
+      "traits": ["神射手", "杀手"],
+      "top_items": ["无尽之刃", "最后的轻语", "巨人杀手"]
+    },
+    "TFT16_Sejuani": {
+      "name": "瑟庄妮",
+      "cost": 4,
+      "traits": ["护卫", "斗士"],
+      "top_items": ["狂徒铠甲", "石像鬼石板甲", "日炎斗篷"]
+    },
+    "TFT16_Sett": {
+      "name": "瑟提",
+      "cost": 1,
+      "traits": ["斗士", "福牛守护者"],
+      "top_items": ["泰坦的坚决", "饮血剑", "斯特拉克的挑战护手"]
+    },
+    "TFT16_Syndra": {
+      "name": "辛德拉",
+      "cost": 2,
+      "traits": ["法师", "唤灵者"],
+      "top_items": ["蓝霸符", "珠光护手", "海克斯科技枪刃"]
+    },
+    "TFT16_Viego": {
+      "name": "佛耶戈",
+      "cost": 5,
+      "traits": ["杀手", "霸主"],
+      "top_items": ["正义之手", "无尽之刃", "巨人杀手"]
+    },
+    "TFT16_Vex": {
+      "name": "薇古丝",
+      "cost": 2,
+      "traits": ["法师", "幻灵战队"],
+      "top_items": ["石像鬼石板甲", "狂徒铠甲", "日炎斗篷"]
+    },
+    "TFT16_Xayah": {
+      "name": "霞",
+      "cost": 4,
+      "traits": ["神射手", "迅捷射手"],
+      "top_items": ["鬼索的狂暴之刃", "无尽之刃", "巨人杀手"]
+    },
+    "TFT16_Yone": {
+      "name": "永恩",
+      "cost": 3,
+      "traits": [ "迅捷战士", "杀手"],
+      "top_items": ["饮血剑", "泰坦的坚决", "水银"]
+    },
+    "TFT16_Zac": {
+      "name": "扎克",
+      "cost": 2,
+      "traits": ["斗士", "霸主"],
+      "top_items": ["狂徒铠甲", "石像鬼石板甲", "日炎斗篷"]
+    },
+    "TFT16_Zed": {
+      "name": "劫",
+      "cost": 3,
+      "traits": ["杀手", "源计划"],
+      "top_items": ["无尽之刃", "正义之手", "巨人杀手"]
+    },
+    "TFT16_Zeri": {
+      "name": "泽丽",
+      "cost": 3,
+      "traits": ["神射手", "源计划"],
+      "top_items": ["鬼索的狂暴之刃", "巨人杀手", "最后的轻语"]
+    },
+    "TFT16_Ziggs": {
+      "name": "吉格斯",
+      "cost": 4,
+      "traits": ["法师", "战略家"],
+      "top_items": ["蓝霸符", "珠光护手", "巨人杀手"]
+    }
+  },
+  "traits": {
+    "TFT16_AnimaSquad": {
+      "name": "幻灵战队",
+      "tiers": [3, 5, 7, 10]
+    },
+    "TFT16_Bastion": {
+      "name": "堡垒卫士",
+      "tiers": [2, 4, 6]
+    },
+    "TFT16_Bruiser": {
+      "name": "斗士",
+      "tiers": [2, 4, 6]
+    },
+    "TFT16_Cyberboss": {
+      "name": "赛博老大",
+      "tiers": [1, 2, 3, 4]
+    },
+    "TFT16_Dynamo": {
+      "name": "强袭射手",
+      "tiers": [2, 4]
+    },
+    "TFT16_Exotech": {
+      "name": "源计划",
+      "tiers": [3, 5, 7, 10]
+    },
+    "TFT16_Genius": {
+      "name": "天才",
+      "tiers": [2, 4]
+    },
+    "TFT16_GoldenOx": {
+      "name": "福牛守护者",
+      "tiers": [2, 4, 6]
+    },
+    "TFT16_Marksman": {
+      "name": "神射手",
+      "tiers": [2, 4, 6]
+    },
+    "TFT16_Nimble": {
+      "name": "迅捷战士",
+      "tiers": [2, 3, 4, 5]
+    },
+    "TFT16_Overlord": {
+      "name": "霸主",
+      "tiers": [1, 2, 3]
+    },
+    "TFT16_Rapidfire": {
+      "name": "迅捷射手",
+      "tiers": [2, 4, 6]
+    },
+    "TFT16_Slayer": {
+      "name": "杀手",
+      "tiers": [2, 4, 6]
+    },
+    "TFT16_Sorcerer": {
+      "name": "法师",
+      "tiers": [2, 4, 6, 8]
+    },
+    "TFT16_Strategist": {
+      "name": "战略家",
+      "tiers": [2, 3, 4, 5]
+    },
+    "TFT16_Syndicate": {
+      "name": "地下魔盗团",
+      "tiers": [3, 5, 7]
+    },
+    "TFT16_Techie": {
+      "name": "技工",
+      "tiers": [2, 4]
+    },
+    "TFT16_Vanguard": {
+      "name": "护卫",
+      "tiers": [2, 4, 6]
+    },
+    "TFT16_Invoker": {
+      "name": "唤灵者",
+      "tiers": [2, 4]
+    }
+  },
+  "items": {
+    "TFT_Item_Bloodthirster": {
+      "name": "饮血剑",
+      "type": "offensive"
+    },
+    "TFT_Item_BlueBuff": {
+      "name": "蓝霸符",
+      "type": "offensive"
+    },
+    "TFT_Item_Deathblade": {
+      "name": "死亡之刃",
+      "type": "offensive"
+    },
+    "TFT_Item_GiantSlayer": {
+      "name": "巨人杀手",
+      "type": "offensive"
+    },
+    "TFT_Item_GuinsoosRageblade": {
+      "name": "鬼索的狂暴之刃",
+      "type": "offensive"
+    },
+    "TFT_Item_HandOfJustice": {
+      "name": "正义之手",
+      "type": "offensive"
+    },
+    "TFT_Item_InfinityEdge": {
+      "name": "无尽之刃",
+      "type": "offensive"
+    },
+    "TFT_Item_JeweledGauntlet": {
+      "name": "珠光护手",
+      "type": "offensive"
+    },
+    "TFT_Item_LastWhisper": {
+      "name": "最后的轻语",
+      "type": "offensive"
+    },
+    "TFT_Item_RabadonsDeathcap": {
+      "name": "灭世者的死亡之帽",
+      "type": "offensive"
+    },
+    "TFT_Item_SpearOfShojin": {
+      "name": "朔极之矛",
+      "type": "offensive"
+    },
+    "TFT_Item_StatikkShiv": {
+      "name": "斯塔缇克电刃",
+      "type": "offensive"
+    },
+    "TFT_Item_TitansResolve": {
+      "name": "泰坦的坚决",
+      "type": "offensive"
+    },
+    "TFT_Item_GargoyleStoneplate": {
+      "name": "石像鬼石板甲",
+      "type": "defensive"
+    },
+    "TFT_Item_WarmogsArmor": {
+      "name": "狂徒铠甲",
+      "type": "defensive"
+    },
+    "TFT_Item_Thornmail": {
+      "name": "荆棘之甲",
+      "type": "defensive"
+    },
+    "TFT_Item_DragonsClaw": {
+      "name": "巨龙之爪",
+      "type": "defensive"
+    },
+    "TFT_Item_SunfireCape": {
+      "name": "日炎斗篷",
+      "type": "defensive"
+    },
+    "TFT_Item_IonicSpark": {
+      "name": "离子火花",
+      "type": "defensive"
+    },
+    "TFT_Item_Quicksilver": {
+      "name": "水银",
+      "type": "utility"
+    },
+    "TFT_Item_ThiefsGloves": {
+      "name": "窃贼手套",
+      "type": "utility"
+    }
+  },
+  "comps": [
+    {
+      "name": "源计划射手",
+      "units": ["克格莫", "贾克斯", "厄运小姐", "艾希", "泽丽", "凯特琳"],
+      "core_items": {
+        "克格莫": ["鬼索的狂暴之刃", "巨人杀手"],
+        "艾希": ["最后的轻语", "无尽之刃"]
+      },
+      "early_units": ["克格莫", "贾克斯", "厄运小姐"],
+      "level_timing": {
+        "6": "D牌找2星克格莫",
+        "8": "找艾希和4费卡"
+      }
+    },
+    {
+      "name": "法师阵容",
+      "units": ["维迦", "辛德拉", "卡尔玛", "妮蔻", "乐芙兰", "佐伊", "奥罗拉"],
+      "core_items": {
+        "维迦": ["蓝霸符", "珠光护手"],
+        "佐伊": ["蓝霸符", "灭世者的死亡之帽"]
+      },
+      "early_units": ["维迦", "辛德拉", "卡尔玛"],
+      "level_timing": {
+        "6": "D牌找2星维迦",
+        "8": "找佐伊和奥罗拉"
+      }
+    },
+    {
+      "name": "迅捷战士",
+      "units": ["贾克斯", "阿卡丽", "格雷福斯", "永恩", "锐雯"],
+      "core_items": {
+        "贾克斯": ["泰坦的坚决", "饮血剑"],
+        "锐雯": ["饮血剑", "泰坦的坚决", "水银"]
+      },
+      "early_units": ["贾克斯", "阿卡丽", "格雷福斯"],
+      "level_timing": {
+        "7": "D牌找2星永恩",
+        "9": "找锐雯"
+      }
+    },
+    {
+      "name": "神射手",
+      "units": ["厄运小姐", "伊泽瑞尔", "烬", "凯特琳", "厄斐琉斯", "莎弥拉"],
+      "core_items": {
+        "烬": ["无尽之刃", "最后的轻语"],
+        "厄斐琉斯": ["鬼索的狂暴之刃", "无尽之刃"]
+      },
+      "early_units": ["厄运小姐", "伊泽瑞尔"],
+      "level_timing": {
+        "7": "D牌找2星烬",
+        "8": "找厄斐琉斯和莎弥拉"
+      }
+    },
+    {
+      "name": "斗士霸主",
+      "units": ["蒙多", "瑟提", "扎克", "科加斯", "费德提克", "佛耶戈"],
+      "core_items": {
+        "科加斯": ["狂徒铠甲", "石像鬼石板甲"],
+        "佛耶戈": ["正义之手", "无尽之刃"]
+      },
+      "early_units": ["蒙多", "瑟提", "扎克"],
+      "level_timing": {
+        "7": "D牌找2星科加斯",
+        "9": "找佛耶戈"
+      }
+    }
+  ]
+}
